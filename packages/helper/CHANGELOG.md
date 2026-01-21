@@ -1,5 +1,17 @@
 # @bingtsingw/orchid-helper
 
+## 0.6.0
+
+### Minor Changes
+
+- [`14d3fa8`](https://github.com/bingtsingw/orchid-helper/commit/14d3fa84fd88ef948e6c3df5f8760c63af671738) Thanks [@bingtsingw](https://github.com/bingtsingw)! - ugprade orchid-orm to 1.58.10
+
+- [`c4ae895`](https://github.com/bingtsingw/orchid-helper/commit/c4ae8955e69cef8f3e73d0b7f6e63b62fd08a31c) Thanks [@bingtsingw](https://github.com/bingtsingw)! - ugprade orchid-orm to 1.36.0
+
+- [`2019805`](https://github.com/bingtsingw/orchid-helper/commit/2019805ceeff46c41a9a15fedd71ab76069aba58) Thanks [@bingtsingw](https://github.com/bingtsingw)! - ugprade orchid-orm to 1.42.0
+
+- [`bf8dfea`](https://github.com/bingtsingw/orchid-helper/commit/bf8dfea8dd7310dd5aea1e963252d21e7555f654) Thanks [@bingtsingw](https://github.com/bingtsingw)! - ugprade orchid-orm to 1.54.1
+
 ## 0.5.0
 
 ### Minor Changes
